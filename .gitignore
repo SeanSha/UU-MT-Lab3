@@ -1,0 +1,61 @@
+# 大文件和模型文件
+*.pt
+*.bin
+*.idx
+checkpoints-*/
+bpe-*/
+data-bin-*/
+word-*/
+
+# 日志文件
+*.out
+*.err
+*.log
+logs/
+slurm-*.out
+
+# 结果文件
+results/
+hyp.*.txt
+generate-*.txt
+
+# 临时文件
+tmp/
+*.tmp
+*.temp
+
+# 数据文件（如果太大）
+lab3-data/
+*.de
+*.en
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 环境文件
+.env
+.venv
+env/
+venv/
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 其他大文件
+*.tar.gz
+*.zip
+*.rar
